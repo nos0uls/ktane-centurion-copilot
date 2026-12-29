@@ -17,7 +17,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the cardinal direction?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/3D%20Maze.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/3D%20Maze.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/3D%20Maze%20embellished%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/3D%20Maze%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%203D%20%D0%BB%D0%B0%D0%B1%D0%B8%D1%80%D0%B8%D0%BD%D1%82).html"
   },
   {
     "id": "AdjacentLettersModule",
@@ -30,7 +32,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Adjacent%20Letters.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Adjacent%20Letters.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Adjacent%20Letters%20lookup%20table%20(samfundev%2C%20Elias).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Adjacent%20Letters%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%BC%D0%B5%D0%B6%D0%BD%D1%8B%D0%B5%20%D0%B1%D1%83%D0%BA%D0%B2%D1%8B)%20%D0%BE%D1%80%D0%B8%D0%B3%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D1%8C.html"
   },
   {
     "id": "spwizAdventureGame",
@@ -46,7 +50,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "Which enemy were you fighting?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Adventure%20Game.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Adventure%20Game.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Adventure%20Game%20condensed%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Adventure%20Game%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D1%80%D0%B8%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D0%B5).html"
   },
   {
     "id": "alphabet",
@@ -59,7 +65,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Alphabet.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Alphabet.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Alphabet%20optimized%20(Nanthelas).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Alphabet%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D0%B8%D1%82).html"
   },
   {
     "id": "AnagramsModule",
@@ -72,7 +80,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Anagrams.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Anagrams.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Anagrams%20embellished%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Anagrams%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%90%D0%BD%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D1%8B).html"
   },
   {
     "id": "spwizAstrology",
@@ -87,7 +97,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Astrology.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Astrology.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Astrology%20lookup%20table%20(Elias%2C%20samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Astrology%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%90%D1%81%D1%82%D1%80%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F).html"
   },
   {
     "id": "BattleshipModule",
@@ -100,7 +112,10 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Battleship.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Battleship.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Battleship%20condensed%20(LeGeND).html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Battleship%20interactive%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Battleship%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B1%D0%BE%D0%B9).html"
   },
   {
     "id": "BigButtonTranslated",
@@ -128,7 +143,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "At which numeric value did you cut the correct wire?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Binary%20LEDs.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Binary%20LEDs.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Binary%20LEDs%20optimized%20(Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Binary%20LEDs%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%94%D0%B2%D0%BE%D0%B8%D1%87%D0%BD%D1%8B%D0%B5%20%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BE%D0%B4%D1%8B).html"
   },
   {
     "id": "BitmapsModule",
@@ -143,7 +160,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "How many pixels were black/white in each quadrant?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Bitmaps.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Bitmaps.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Bitmaps%20condensed%20(Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Bitmaps%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%91%D0%B8%D1%82%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%B8%D0%B7%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F).html"
   },
   {
     "id": "BitOps",
@@ -156,7 +175,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Bitwise%20Operations.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Bitwise%20Operations.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Bitwise%20Operations%20condensed%20(LeGeND).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Bitwise%20Operations%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%BE%D0%B1%D0%B8%D1%82%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D0%B8).html"
   },
   {
     "id": "BlindAlleyModule",
@@ -169,7 +190,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Blind%20Alley.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Blind%20Alley.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Blind%20Alley%20lookup%20table%20(Nanthelas%2C%20uku1928).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Blind%20Alley%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%BB%D0%B5%D0%BF%D0%B0%D1%8F%20%D0%B0%D0%BB%D0%BB%D0%B5%D1%8F).html"
   },
   {
     "id": "booleanVennModule",
@@ -182,7 +205,10 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Boolean%20Venn%20Diagram.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Boolean%20Venn%20Diagram.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Boolean%20Venn%20Diagram%20lookup%20table%20(Katarina).html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Boolean%20Venn%20Diagram%20interactive%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Boolean%20Venn%20Diagram%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%91%D1%83%D0%BB%D0%B5%D0%B2%D0%B0%20%D0%B4%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0%20%D0%92%D0%B5%D0%BD%D0%BD%D0%B0).html"
   },
   {
     "id": "BrokenButtonsModule",
@@ -197,7 +223,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the correct buttons you pressed?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Broken%20Buttons.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Broken%20Buttons.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Broken%20Buttons%20condensed%20(Freelancer1025).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Broken%20Buttons%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%BB%D0%BE%D0%BC%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8).html"
   },
   {
     "id": "CaesarCipherModule",
@@ -210,7 +238,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Caesar%20Cipher.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Caesar%20Cipher.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Caesar%20Cipher%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A8%D0%B8%D1%84%D1%80%20%D0%A6%D0%B5%D0%B7%D0%B0%D1%80%D1%8F).html"
   },
   {
     "id": "CheapCheckoutModule",
@@ -225,7 +254,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the paid amounts?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Cheap%20Checkout.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Cheap%20Checkout.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Cheap%20Checkout%20optimized%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Cheap%20Checkout%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%B2%D0%BE%D0%B1%D0%BE%D0%B4%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%81%D1%81%D0%B0!).html"
   },
   {
     "id": "ChessModule",
@@ -240,7 +271,10 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the coordinates?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Chess.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Chess.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Chess%20optimized%20(Timwi).html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Chess%20interactive%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Chess%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A8%D0%B0%D1%85%D0%BC%D0%B0%D1%82%D1%8B).html"
   },
   {
     "id": "ChordQualities",
@@ -256,7 +290,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What notes were in the given chord?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Chord%20Qualities.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Chord%20Qualities.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Chord%20Qualities%20lookup%20table%20(IHateLife).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Chord%20Qualities%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%90%D0%BA%D0%BA%D0%BE%D1%80%D0%B4%D0%BD%D1%8B%D0%B5%20%D0%BB%D0%B0%D0%B4%D1%8B).html"
   },
   {
     "id": "colormath",
@@ -269,7 +305,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Color%20Math.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Color%20Math.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Color%20Math%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0%20%D1%86%D0%B2%D0%B5%D1%82%D0%BE%D0%B2).html"
   },
   {
     "id": "ColoredSquaresModule",
@@ -284,7 +321,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the first color group?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Colored%20Squares.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Colored%20Squares.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Colored%20Squares%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A6%D0%B2%D0%B5%D1%82%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82%D1%8B).html"
   },
   {
     "id": "ColourFlash",
@@ -301,7 +339,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Colour%20Flash.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Colour%20Flash.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Colour%20Flash%20all%20languages%20condensed%20(LotsOfS).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Colour%20Flash%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A6%D0%B2%D0%B5%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D1%81%D0%BF%D1%8B%D1%88%D0%BA%D0%B0).html"
   },
   {
     "id": "combinationLock",
@@ -316,7 +356,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Combination%20Lock.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Combination%20Lock.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Combination%20Lock%20optimized%20(Blananas2).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Combination%20Lock%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D0%BE%D0%B4%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B7%D0%B0%D0%BC%D0%BE%D0%BA).html"
   },
   {
     "id": "complicatedButtonsModule",
@@ -329,7 +371,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Complicated%20Buttons.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Complicated%20Buttons.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Complicated%20Buttons%20optimized%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Complicated%20Buttons%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%BB%D0%BE%D0%B6%D0%BD%D1%8B%D0%B5%20%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B8).html"
   },
   {
     "id": "graphModule",
@@ -342,7 +386,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Connection%20Check.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Connection%20Check.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Connection%20Check%20optimized%20(Elias).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Connection%20Check%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0%20%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F).html"
   },
   {
     "id": "CoordinatesModule",
@@ -358,7 +404,10 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the solution you selected first?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Coordinates.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Coordinates.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Coordinates%20optimized%20(Blananas2).html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Coordinates%20interactive%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Coordinates%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D0%BE%D0%BE%D1%80%D0%B4%D0%B8%D0%BD%D0%B0%D1%82%D1%8B).html"
   },
   {
     "id": "CrazyTalk",
@@ -373,7 +422,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Crazy%20Talk.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Crazy%20Talk.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Crazy%20Talk%20embellished%20alphabetized%20(FaustianGD).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Crazy%20Talk%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%91%D0%BE%D0%BB%D1%82%D0%BE%D0%B2%D0%BD%D1%8F)%20%D0%BE%D1%80%D0%B8%D0%B3%D0%B8%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9.html"
   },
   {
     "id": "CreationModule",
@@ -388,7 +439,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the weather conditions on each day?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Creation.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Creation.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Creation%20optimized%20(Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Creation%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5).html"
   },
   {
     "id": "CryptModule",
@@ -403,7 +456,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Cryptography.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Cryptography.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Cryptography%20optimized%20(Nanthelas%2C%20samfundev%2C%20Lebossle).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Cryptography%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D1%80%D0%B8%D0%BF%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F).html"
   },
   {
     "id": "DoubleOhModule",
@@ -418,7 +473,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "Which button was the submit button?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Double-Oh.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Double-Oh.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Double-Oh%20optimized%20(ZekNikZ).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Double-Oh%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9D%D0%BE%D0%BB%D1%8C-%D0%9D%D0%BE%D0%BB%D1%8C).html"
   },
   {
     "id": "Emoji Math",
@@ -431,7 +488,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Emoji%20Math.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Emoji%20Math.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Emoji%20Math%20embellished%20(FaustianGD).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Emoji%20Math%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%BC%D0%B0%D0%B9%D0%BB%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0).html"
   },
   {
     "id": "EnglishTest",
@@ -444,7 +503,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/English%20Test.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/English%20Test.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/English%20Test%20optimized%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/English%20Test%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%90%D0%BD%D0%B3%D0%BB%D0%B8%D0%B9%D1%81%D0%BA%D0%B8%D0%B9%20%D1%82%D0%B5%D1%81%D1%82)%20(PoisonGreen).html"
   },
   {
     "id": "fastMath",
@@ -459,7 +520,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the last pair of letters?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Fast%20Math.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Fast%20Math.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Fast%20Math%20optimized%20(Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Fast%20Math%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%B0%D1%8F%20%D0%BC%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0).html"
   },
   {
     "id": "fizzBuzzModule",
@@ -474,7 +537,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the displayed numbers?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/FizzBuzz.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/FizzBuzz.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/FizzBuzz%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20FizzBuzz).html"
   },
   {
     "id": "FollowTheLeaderModule",
@@ -487,7 +551,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Follow%20the%20Leader.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Follow%20the%20Leader.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Follow%20the%20Leader%20condensed%20(Nanthelas%2C%20Infusion).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Follow%20the%20Leader%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%92%D1%81%D0%BB%D0%B5%D0%B4%20%D0%B7%D0%B0%20%D0%B3%D0%BB%D0%B0%D0%B2%D0%B0%D1%80%D1%91%D0%BC).html"
   },
   {
     "id": "ForeignExchangeRates",
@@ -500,7 +566,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Foreign%20Exchange%20Rates.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Foreign%20Exchange%20Rates.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Foreign%20Exchange%20Rates%20optimized%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Foreign%20Exchange%20Rates%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9E%D0%B1%D0%BC%D0%B5%D0%BD%20%D0%B2%D0%B0%D0%BB%D1%8E%D1%82).html"
   },
   {
     "id": "MemoryV2",
@@ -517,7 +585,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the displayed digits in each stage?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Forget%20Me%20Not.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Forget%20Me%20Not.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Forget%20Me%20Not%20condensed%20(LeGeND).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Forget%20Me%20Not%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9D%D0%B5%D0%B7%D0%B0%D0%B1%D1%83%D0%B4%D0%BA%D0%B0).html"
   },
   {
     "id": "FriendshipModule",
@@ -530,7 +600,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Friendship.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Friendship.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Friendship%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%94%D1%80%D1%83%D0%B6%D0%B1%D0%B0).html"
   },
   {
     "id": "HexamazeModule",
@@ -545,7 +616,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the color of the pawn?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Hexamaze.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Hexamaze.html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Hexamaze%20interactive%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Hexamaze%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%93%D0%B5%D0%BA%D1%81%D0%B0%D0%B1%D0%B8%D1%80%D0%B8%D0%BD%D1%82).html"
   },
   {
     "id": "iceCreamModule",
@@ -561,7 +634,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "Which flavors were on offer to each customer?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Ice%20Cream.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Ice%20Cream.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Ice%20Cream%20lookup%20table%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Ice%20Cream%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%BE%D1%80%D0%BE%D0%B6%D0%B5%D0%BD%D0%BE%D0%B5).html"
   },
   {
     "id": "Laundry",
@@ -574,7 +649,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Laundry.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Laundry.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Laundry%20lookup%20table%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Laundry%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D1%80%D0%B0%D1%87%D0%B5%D1%87%D0%BD%D0%B0%D1%8F).html"
   },
   {
     "id": "LEDEnc",
@@ -589,7 +666,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the correct button presses?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/LED%20Encryption.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/LED%20Encryption.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/LED%20Encryption%20lookup%20table%20(Timwi%2C%20Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/LED%20Encryption%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A8%D0%B8%D1%84%D1%80%20%D1%81%D0%B2%D0%B5%D1%82%D0%BE%D0%B4%D0%B8%D0%BE%D0%B4%D0%BE%D0%B2).html"
   },
   {
     "id": "LetterKeys",
@@ -602,7 +681,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Letter%20Keys.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Letter%20Keys.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Letter%20Keys%20lookup%20table%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Letter%20Keys%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D0%BB%D0%B0%D0%B2%D0%B8%D1%88%D0%B8%20%D1%81%20%D0%B1%D1%83%D0%BA%D0%B2%D0%B0%D0%BC%D0%B8).html"
   },
   {
     "id": "LightCycleModule",
@@ -615,7 +696,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Light%20Cycle.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Light%20Cycle.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Light%20Cycle%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A6%D0%B8%D0%BA%D0%BB%20%D1%81%D0%B2%D0%B5%D1%82%D0%B0).html"
   },
   {
     "id": "Listening",
@@ -632,7 +714,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Listening.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Listening.html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Listening%20alternate%20interactive%20(Jawly_Gaming%2C%20samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Listening%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D1%80%D0%BE%D1%81%D0%BB%D1%83%D1%88%D0%BA%D0%B0).html"
   },
   {
     "id": "Logic",
@@ -645,7 +729,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Logic.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Logic.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Logic%20optimized%20(LeGeND).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Logic%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9B%D0%BE%D0%B3%D0%B8%D0%BA%D0%B0).html"
   },
   {
     "id": "Microcontroller",
@@ -660,7 +746,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "In which order did the LEDs light up?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Microcontroller.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Microcontroller.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Microcontroller%20optimized%20(Elias%2C%20Andy).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Microcontroller%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%B8%D0%BA%D1%80%D0%BE%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80).html"
   },
   {
     "id": "MinesweeperModule",
@@ -675,7 +763,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the color of the starting cell?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Minesweeper.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Minesweeper.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Minesweeper%20condensed%20(Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Minesweeper%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%B0%D0%BF%D1%91%D1%80).html"
   },
   {
     "id": "ModuleAgainstHumanity",
@@ -688,7 +778,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Modules%20Against%20Humanity.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Modules%20Against%20Humanity.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Modules%20Against%20Humanity%20condensed%20(Megum).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Modules%20Against%20Humanity%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%BE%D0%B4%D1%83%D0%BB%D0%B8%20%D0%BF%D1%80%D0%BE%D1%82%D0%B8%D0%B2%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B0).html"
   },
   {
     "id": "monsplodeFight",
@@ -706,7 +798,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "Which moves were selectable?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Monsplode%2C%20Fight!.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Monsplode%2C%20Fight!.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Monsplode%2C%20Fight!%20optimized%20(Nanthelas).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Monsplode%2C%20Fight!%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%BE%D0%BD%D1%81%D0%BF%D0%BB%D0%BE%D0%B4%D1%8B%2C%20%D0%B2%20%D0%B0%D1%82%D0%B0%D0%BA%D1%83!).html"
   },
   {
     "id": "MorseCodeTranslated",
@@ -734,7 +828,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the received letters?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Morsematics.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Morsematics.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Morsematics%20optimized%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Morsematics%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%BE%D1%80%D0%B7%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0).html"
   },
   {
     "id": "MouseInTheMaze",
@@ -750,7 +846,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "Which color sphere was the goal?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Mouse%20In%20The%20Maze.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Mouse%20In%20The%20Maze.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Mouse%20In%20The%20Maze%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D1%8B%D1%88%D1%8C%20%D0%B2%20%D0%BB%D0%B0%D0%B1%D0%B8%D1%80%D0%B8%D0%BD%D1%82%D0%B5).html"
   },
   {
     "id": "murder",
@@ -766,7 +863,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "Where was the body found?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Murder.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Murder.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Murder%20lookup%20table%20(Timwi%2C%20samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Murder%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A3%D0%B1%D0%B8%D0%B9%D1%81%D1%82%D0%B2%D0%BE).html"
   },
   {
     "id": "MysticSquareModule",
@@ -781,7 +880,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the position of the skull?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Mystic%20Square.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Mystic%20Square.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Mystic%20Square%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%97%D0%B0%D0%B3%D0%B0%D0%B4%D0%BE%D1%87%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82).html"
   },
   {
     "id": "neutralization",
@@ -796,7 +896,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the acid's color/volume?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Neutralization.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Neutralization.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Neutralization%20lookup%20table%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Neutralization%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9D%D0%B5%D0%B9%D1%82%D1%80%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F).html"
   },
   {
     "id": "NumberPad",
@@ -809,7 +911,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Number%20Pad.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Number%20Pad.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Number%20Pad%20lookup%20table%20(CaitSith2).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Number%20Pad%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D0%B0).html"
   },
   {
     "id": "OnlyConnectModule",
@@ -824,7 +928,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the positions of the Egyptian hieroglyphs?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Only%20Connect.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Only%20Connect.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Only%20Connect%20embellished%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Only%20Connect%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9B%D0%B8%D1%88%D1%8C%20%D1%81%D0%BE%D0%B5%D0%B4%D0%B8%D0%BD%D0%B8%D1%82%D0%B5!).html"
   },
   {
     "id": "OrientationCube",
@@ -841,7 +947,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Orientation%20Cube.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Orientation%20Cube.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Orientation%20Cube%20optimized%20(Andy).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Orientation%20Cube%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9E%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BA%D1%83%D0%B1%D0%B0).html"
   },
   {
     "id": "PasswordsTranslated",
@@ -869,7 +977,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the initial color sequence?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Perspective%20Pegs.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Perspective%20Pegs.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Perspective%20Pegs%20condensed%20(Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Perspective%20Pegs%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%92%D0%B7%D0%B3%D0%BB%D1%8F%D0%B4%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BB%D1%8B%D1%88%D0%BA%D0%B8).html"
   },
   {
     "id": "PianoKeys",
@@ -882,7 +992,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Piano%20Keys.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Piano%20Keys.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Piano%20Keys%20optimized%20(mathgeniusach%2C%20Rexkix%2C%20LeGeND).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Piano%20Keys%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%B8%D0%B0%D0%BD%D0%B8%D0%BD%D0%BE).html"
   },
   {
     "id": "MazeV2",
@@ -897,7 +1009,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Plumbing.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Plumbing.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Plumbing%20condensed%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Plumbing%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A2%D1%80%D1%83%D0%B1%D0%BE%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4).html"
   },
   {
     "id": "PointOfOrderModule",
@@ -910,7 +1024,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Point%20of%20Order.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Point%20of%20Order.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Point%20of%20Order%20lookup%20table%20(Lebossle).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Point%20of%20Order%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%BE%D1%80%D1%8F%D0%B4%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B9).html"
   },
   {
     "id": "Probing",
@@ -925,7 +1041,10 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the missing frequencies in each wire?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Probing.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Probing.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Probing%20condensed%20(Timwi).html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Probing%20interactive%20(adc).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Probing%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D1%80%D0%BE%D0%B7%D0%B2%D0%BE%D0%BD%D0%BA%D0%B0).html"
   },
   {
     "id": "resistors",
@@ -938,7 +1057,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Resistors.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Resistors.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Resistors%20condensed%20(Nanthelas).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Resistors%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A0%D0%B5%D0%B7%D0%B8%D1%81%D1%82%D0%BE%D1%80%D1%8B).html"
   },
   {
     "id": "MusicRhythms",
@@ -953,7 +1074,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the color?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Rhythms.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Rhythms.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Rhythms%20optimized%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Rhythms%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A0%D0%B8%D1%82%D0%BC%D1%8B).html"
   },
   {
     "id": "RockPaperScissorsLizardSpockModule",
@@ -966,7 +1089,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Rock-Paper-Scissors-Lizard-Spock.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Rock-Paper-Scissors-Lizard-Spock.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Rock-Paper-Scissors-Lizard-Spock%20embellished%20(Rexkix).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Rock-Paper-Scissors-Lizard-Spock%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D1%8C-%D0%9D%D0%BE%D0%B6%D0%BD%D0%B8%D1%86%D1%8B-%D0%91%D1%83%D0%BC%D0%B0%D0%B3%D0%B0-%D0%AF%D1%89%D0%B5%D1%80%D0%B8%D1%86%D0%B0-%D0%A1%D0%BF%D0%BE%D0%BA).html"
   },
   {
     "id": "KeypadV2",
@@ -981,7 +1106,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Round%20Keypad.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Round%20Keypad.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Round%20Keypad%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D1%80%D1%83%D0%B3%D0%BB%D0%B0%D1%8F%20%D0%BA%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D0%B0).html"
   },
   {
     "id": "RubiksCubeModule",
@@ -994,7 +1120,10 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Rubik's%20Cube.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Rubik's%20Cube.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Rubik%27s%20Cube%20lookup%20table%20(Katarina).html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Rubik%27s%20Cube%20interactive%20(LuminoscityTim).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Rubik%27s%20Cube%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D1%83%D0%B1%D0%B8%D0%BA%20%D0%A0%D1%83%D0%B1%D0%B8%D0%BA%D0%B0).html"
   },
   {
     "id": "PasswordV2",
@@ -1007,7 +1136,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Safety%20Safe.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Safety%20Safe.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Safety%20Safe%20condensed%20(mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Safety%20Safe%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%B5%D0%B9%D1%84).html"
   },
   {
     "id": "SeaShells",
@@ -1022,7 +1153,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the phrases?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Sea%20Shells.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Sea%20Shells.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Sea%20Shells%20lookup%20table%20(Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Sea%20Shells%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B5%20%D1%80%D0%B0%D0%BA%D1%83%D1%88%D0%BA%D0%B8).html"
   },
   {
     "id": "Semaphore",
@@ -1037,7 +1170,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Semaphore.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Semaphore.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Semaphore%20optimized%20(Nanthelas).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Semaphore%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%B5%D0%BC%D0%B0%D1%84%D0%BE%D1%80).html"
   },
   {
     "id": "shapeshift",
@@ -1052,7 +1187,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the initial shape?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Shape%20Shift.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Shape%20Shift.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Shape%20Shift%20optimized%20(Nanthelas).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Shape%20Shift%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%84%D0%BE%D1%80%D0%BC%D1%8B).html"
   },
   {
     "id": "SillySlots",
@@ -1067,7 +1204,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the slots in each stage?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Silly%20Slots.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Silly%20Slots.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Silly%20Slots%20lookup%20table%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Silly%20Slots%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9E%D0%B4%D0%BD%D0%BE%D1%80%D1%83%D0%BA%D0%B8%D0%B9%20%D0%B1%D0%B0%D0%BD%D0%B4%D0%B8%D1%82).html"
   },
   {
     "id": "SimonScreamsModule",
@@ -1083,7 +1222,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "Which rules applied in which stage(s)?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Simon%20Screams.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Simon%20Screams.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Simon%20Screams%20condensed%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Simon%20Screams%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%B0%D0%B9%D0%BC%D0%BE%D0%BD%20%D0%BA%D1%80%D0%B8%D1%87%D0%B8%D1%82).html"
   },
   {
     "id": "SimonV2",
@@ -1098,7 +1239,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "Which color(s) flashed in the first three stages?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Simon%20States.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Simon%20States.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Simon%20States%20condensed%20(Nanthelas).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Simon%20States%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%B0%D0%B9%D0%BC%D0%BE%D0%BD%20%D1%83%D1%82%D0%B2%D0%B5%D1%80%D0%B6%D0%B4%D0%B0%D0%B5%D1%82).html"
   },
   {
     "id": "SkewedSlotsModule",
@@ -1113,7 +1256,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the original numbers?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Skewed%20Slots.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Skewed%20Slots.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Skewed%20Slots%20optimized%20(mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Skewed%20Slots%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%98%D1%81%D0%BA%D0%B0%D0%B6%D1%91%D0%BD%D0%BD%D1%8B%D0%B5%20%D1%81%D0%BB%D0%BE%D1%82%D1%8B).html"
   },
   {
     "id": "SouvenirModule",
@@ -1130,7 +1275,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the first module the other Souvenir asked a question about?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Souvenir.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Souvenir.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Souvenir%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D1%83%D0%B2%D0%B5%D0%BD%D0%B8%D1%80).html"
   },
   {
     "id": "ButtonV2",
@@ -1143,7 +1289,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Square%20Button.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Square%20Button.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Square%20Button%20optimized%20(mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Square%20Button%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D0%B2%D0%B0%D0%B4%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BD%D0%BE%D0%BF%D0%BA%D0%B0).html"
   },
   {
     "id": "switchModule",
@@ -1160,7 +1308,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Switches.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Switches.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Switches%20optimized%20(Nanthelas).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Switches%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%B5%D1%80%D0%B5%D0%BA%D0%BB%D1%8E%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D0%B8).html"
   },
   {
     "id": "symbolicPasswordModule",
@@ -1173,7 +1323,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Symbolic%20Password.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Symbolic%20Password.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Symbolic%20Password%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%B0%D1%80%D0%BE%D0%BB%D1%8C).html"
   },
   {
     "id": "TextField",
@@ -1188,7 +1339,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the displayed letter?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Text%20Field.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Text%20Field.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Text%20Field%20optimized%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Text%20Field%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%BE%D0%BB%D0%B5%20%D0%B8%D0%B7%20%D0%B1%D1%83%D0%BA%D0%B2).html"
   },
   {
     "id": "TheBulbModule",
@@ -1203,7 +1356,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the correct button presses?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/The%20Bulb.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/The%20Bulb.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/The%20Bulb%20lookup%20table%20(Elias).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/The%20Bulb%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9B%D0%B0%D0%BC%D0%BF%D0%BE%D1%87%D0%BA%D0%B0).html"
   },
   {
     "id": "TheClockModule",
@@ -1216,7 +1371,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/The%20Clock.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/The%20Clock.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/The%20Clock%20condensed%20(mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/The%20Clock%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A7%D0%B0%D1%81%D1%8B).html"
   },
   {
     "id": "TheGamepadModule",
@@ -1231,7 +1388,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the numbers?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/The%20Gamepad.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/The%20Gamepad.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/The%20Gamepad%20lookup%20table%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/The%20Gamepad%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%93%D0%B5%D0%B9%D0%BC%D0%BF%D0%B0%D0%B4).html"
   },
   {
     "id": "screw",
@@ -1244,7 +1403,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/The%20Screw.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/The%20Screw.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/The%20Screw%20condensed%20(Quinn%20Wuest).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/The%20Screw%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%92%D0%B8%D0%BD%D1%82).html"
   },
   {
     "id": "ThirdBase",
@@ -1259,7 +1420,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What were the display words?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Third%20Base.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Third%20Base.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Third%20Base%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%90%20%D0%BC%D0%B5%D0%BD%D1%8F%20%E2%80%93%20%D0%A1%D0%B0%D0%B2%D0%B0).html"
   },
   {
     "id": "TicTacToeModule",
@@ -1274,7 +1436,10 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the initial state of the field?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Tic%20Tac%20Toe.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Tic%20Tac%20Toe.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Tic%20Tac%20Toe%20optimized%20(samfundev).html",
+    "interactiveManualUrl": "https://ktane.timwi.de/HTML/Tic%20Tac%20Toe%20interactive%20(LuminoscityTim).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Tic%20Tac%20Toe%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D1%80%D0%B5%D1%81%D1%82%D0%B8%D0%BA%D0%B8-%D0%BD%D0%BE%D0%BB%D0%B8%D0%BA%D0%B8).html"
   },
   {
     "id": "TurnTheKey",
@@ -1290,7 +1455,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Turn%20The%20Key.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Turn%20The%20Key.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Turn%20The%20Key%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%82%20%D0%BA%D0%BB%D1%8E%D1%87%D0%B0).html"
   },
   {
     "id": "TurnTheKeyAdvanced",
@@ -1306,7 +1472,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Turn%20The%20Keys.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Turn%20The%20Keys.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Turn%20The%20Keys%20optimized%20(Timwi%2C%20Blananas2).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Turn%20The%20Keys%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%82%20%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%B9).html"
   },
   {
     "id": "TwoBits",
@@ -1323,7 +1491,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Two%20Bits.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Two%20Bits.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Two%20Bits%20optimized%20(Nanthelas).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Two%20Bits%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%94%D0%B2%D0%B0%20%D0%B1%D0%B8%D1%82%D0%B0).html"
   },
   {
     "id": "webDesign",
@@ -1336,7 +1506,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Web%20Design.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Web%20Design.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Web%20Design%20optimized%20(samfundev%2C%20rand06).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Web%20Design%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%92%D0%B5%D0%B1-%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD).html"
   },
   {
     "id": "WhosOnFirstTranslated",
@@ -1362,7 +1534,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Wire%20Placement.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Wire%20Placement.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Wire%20Placement%20embellished%20(Timwi%2C%20uku1928).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Wire%20Placement%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A0%D0%B0%D1%81%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BE%D0%B2).html"
   },
   {
     "id": "WordScrambleModule",
@@ -1375,7 +1549,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Word%20Scramble.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Word%20Scramble.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Word%20Scramble%20lookup%20table%20(Lebossle).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Word%20Scramble%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D1%88%D0%BA%D0%B0).html"
   },
   {
     "id": "WordSearchModule",
@@ -1388,7 +1564,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Word%20Search.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Word%20Search.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Word%20Search%20lookup%20table%20(Elias).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Word%20Search%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%BE%D0%B8%D1%81%D0%BA%20%D1%81%D0%BB%D0%BE%D0%B2%D0%B0).html"
   },
   {
     "id": "YahtzeeModule",
@@ -1403,7 +1581,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
       "What was the first roll?"
     ],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Yahtzee.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Yahtzee.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Yahtzee%20condensed%20(mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Yahtzee%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%BE%D0%BA%D0%B5%D1%80%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D1%81%D1%82%D1%8F%D1%85).html"
   },
   {
     "id": "ZooModule",
@@ -1416,7 +1596,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "souvenirSupported": false,
     "souvenirQuestions": [],
     "ttkRoles": [],
-    "manualUrl": "https://ktane.timwi.de/HTML/Zoo.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Zoo.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Zoo%20embellished%20(samfundev).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Zoo%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%97%D0%BE%D0%BE%D0%BF%D0%B0%D1%80%D0%BA).html"
   },
   {
     "id": "Venn",
@@ -1431,7 +1613,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Complicated%20Wires.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Complicated%20Wires.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Complicated%20Wires%20optimized%20(LeGeND%2C%20Lebossle%2C%20uku1928).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Complicated%20Wires%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%BB%D0%BE%D0%B6%D0%BD%D1%8B%D0%B5%20%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%B0).html"
   },
   {
     "id": "Keypad",
@@ -1446,7 +1630,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Keypad.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Keypad.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Keypad%20optimized%20(mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Keypad%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D0%BB%D0%B0%D0%B2%D0%B8%D0%B0%D1%82%D1%83%D1%80%D0%B0).html"
   },
   {
     "id": "Maze",
@@ -1463,7 +1649,8 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Maze.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Maze.html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Maze%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9B%D0%B0%D0%B1%D0%B8%D1%80%D0%B8%D0%BD%D1%82).html"
   },
   {
     "id": "Memory",
@@ -1481,7 +1668,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Memory.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Memory.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Memory%20optimized%20(mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Memory%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D1%8C).html"
   },
   {
     "id": "Morse",
@@ -1496,7 +1685,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Morse%20Code.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Morse%20Code.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Morse%20Code%20optimized%20(Aurora%20Aquir).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Morse%20Code%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%90%D0%B7%D0%B1%D1%83%D0%BA%D0%B0%20%D0%9C%D0%BE%D1%80%D0%B7%D0%B5).html"
   },
   {
     "id": "Password",
@@ -1511,7 +1702,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Password.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Password.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Password%20optimized%20(mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Password%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%B0%D1%80%D0%BE%D0%BB%D1%8C).html"
   },
   {
     "id": "Simon",
@@ -1528,7 +1721,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Simon%20Says.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Simon%20Says.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Simon%20Says%20optimized%20(Blananas2%2C%20mathgeniuszach).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Simon%20Says%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%A1%D0%B0%D0%B9%D0%BC%D0%BE%D0%BD%20%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B8%D1%82).html"
   },
   {
     "id": "BigButton",
@@ -1545,7 +1740,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/The%20Button.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/The%20Button.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/The%20Button%20lookup%20table%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/The%20Button%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9A%D0%BD%D0%BE%D0%BF%D0%BA%D0%B0).html"
   },
   {
     "id": "WhosOnFirst",
@@ -1562,7 +1759,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Who's%20on%20First.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Who's%20on%20First.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Who%27s%20on%20First%20all%20languages%20condensed%20(LotsOfS).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Who%27s%20on%20First%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9C%D0%B5%D0%BD%D1%8F%20%D0%B7%D0%BE%D0%B2%D1%83%D1%82%20%D0%90%D0%B2%D0%B0%D1%81%2C%20%D0%B0%20%D0%B2%D0%B0%D1%81%EF%BC%9F).html"
   },
   {
     "id": "WireSequence",
@@ -1579,7 +1778,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "leftAfter"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Wire%20Sequence.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Wire%20Sequence.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Wire%20Sequence%20optimized%20(Deaf%2C%20uku1928).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Wire%20Sequence%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BE%D0%B2).html"
   },
   {
     "id": "Wires",
@@ -1594,7 +1795,9 @@ export const CENTURION_MODULES: ModuleDefinition[] = [
     "ttkRoles": [
       "rightBefore"
     ],
-    "manualUrl": "https://ktane.timwi.de/HTML/Wires.html"
+    "manualUrl": "https://ktane.timwi.de/HTML/Wires.html",
+    "condensedManualUrl": "https://ktane.timwi.de/HTML/Wires%20optimized%20(Timwi).html",
+    "ruManualUrl": "https://ktane.timwi.de/HTML/Wires%20translated%20(%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9%20%E2%80%94%20%D0%9F%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%B0).html"
   }
 ];
 

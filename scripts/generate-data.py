@@ -182,6 +182,43 @@ def parse_souvenir_table(html_text: str) -> dict[str, list[str]]:
                 souv_map[canonical_key(norm)] = qs
     return souv_map
 
+def pick_alt_manual_urls(name: str, sheets: list[str] | None) -> dict[str, str]:
+    if not sheets:
+        return {}
+    html_sheets = [s.split('|')[0] for s in sheets if '|html|' in s]
+    out: dict[str, str] = {}
+
+    def to_url(tag: str) -> str:
+        raw_name = (name + tag).replace('/', '')
+        return f"https://ktane.timwi.de/HTML/{urllib.parse.quote(raw_name, safe='-_.!~*()')}.html"
+
+    # Condensed / optimized (non-translated, non-interactive)
+    en_sheets = [t for t in html_sheets if not t.lstrip().startswith('translated')]
+    for kw in ['lookup table', 'optimized', 'condensed', 'embellished']:
+        cand = [t for t in en_sheets if kw in t.lower() and 'interactive' not in t.lower()]
+        if cand:
+            out['condensedManualUrl'] = to_url(cand[0])
+            break
+
+    # Interactive HTML helper
+    inter = [t for t in en_sheets if 'interactive' in t.lower()]
+    if inter:
+        out['interactiveManualUrl'] = to_url(inter[0])
+
+    # Russian translation (prefer plain Russian over английский/мод variants)
+    ru = [t for t in html_sheets if 'русский' in t.lower()]
+    if ru:
+        ru_sorted = sorted(
+            ru,
+            key=lambda t: (
+                1 if ('английский' in t.lower() or ' мод' in t.lower()) else 0,
+                len(t),
+            ),
+        )
+        out['ruManualUrl'] = to_url(ru_sorted[0])
+
+    return out
+
 def build_manual_url(name: str, sheet: str | None = None) -> str:
     # Standard Timwi manual URL pattern
     encoded = urllib.parse.quote(name.replace('/', ''), safe="-_.!~*'()")
@@ -243,7 +280,8 @@ def main():
                 missing_souvenir.append(name)
         quirks_raw = m.get('Quirks') or ''
         quirks = [q.strip() for q in quirks_raw.split(',') if q.strip()]
-        modules_out.append({
+        alt_urls = pick_alt_manual_urls(name, m.get('Sheets'))
+        entry = {
             'id': m['ModuleID'],
             'name': name,
             'origin': origin,
@@ -255,7 +293,9 @@ def main():
             'souvenirQuestions': questions,
             'ttkRoles': get_ttk_roles(name),
             'manualUrl': build_manual_url(name),
-        })
+        }
+        entry.update(alt_urls)
+        modules_out.append(entry)
 
     for mid in modded_ids:
         assert mid in mods_by_id, f'ModuleID not found in Timwi raw JSON: {mid}'

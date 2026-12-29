@@ -41,6 +41,8 @@ export interface ModuleDefinition {
   ttkRoles: TtkRole[];
   manualUrl: string;
   condensedManualUrl?: string;
+  interactiveManualUrl?: string;
+  ruManualUrl?: string;
 }
 
 export interface NeedyOption {

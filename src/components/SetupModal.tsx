@@ -110,6 +110,41 @@ export function SetupModal({ open, onClose }: SetupModalProps) {
                 </a>
               ))}
             </div>
+
+            <details className="rounded-lg border border-slate-800 bg-slate-950/50 px-3.5 py-2.5 text-xs">
+              <summary className="cursor-pointer font-medium text-slate-300 hover:text-slate-100">
+                Пошаговые сборники Road to Centurion (Секции 01–11) и доп. ссылки
+              </summary>
+              <div className="mt-2.5 flex flex-wrap gap-1.5">
+                {Array.from({ length: 11 }, (_, idx) => {
+                  const num = String(idx + 1).padStart(2, '0');
+                  return (
+                    <a
+                      key={num}
+                      href={`https://lotsofs.github.io/KTANE/Road%20To%20Centurion%20${num}.html`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 rounded border border-slate-700 bg-slate-900 px-2 py-1 text-[11px] text-sky-300 hover:border-sky-500/50"
+                    >
+                      Секция {num}
+                      <ExternalLink className="h-2.5 w-2.5" />
+                    </a>
+                  );
+                })}
+                <a
+                  href="https://lotsofs.github.io/KTANE/CenturionNoNum.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 rounded border border-slate-700 bg-slate-900 px-2 py-1 text-[11px] text-slate-300 hover:border-slate-500"
+                >
+                  Centurion без нумерации
+                  <ExternalLink className="h-2.5 w-2.5" />
+                </a>
+              </div>
+              <p className="mt-2 text-[11px] text-slate-500">
+                На карточке каждого модуля справа от «Мануал» есть стрелка ▾ — там свёрнуты сжатые (lookup/optimized), интерактивные и русские версии.
+              </p>
+            </details>
           </section>
 
           {/* Section 3: How a run works */}

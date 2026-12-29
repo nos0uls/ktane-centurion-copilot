@@ -95,6 +95,7 @@ export function ModulesTab({
   const [mineOnly, setMineOnly] = useState(false);
   const [needyOpen, setNeedyOpen] = useState(false);
   const [expandedSouvenir, setExpandedSouvenir] = useState<Record<string, boolean>>({});
+  const [expandedManuals, setExpandedManuals] = useState<Record<string, boolean>>({});
   const [pendingSolveConfirm, setPendingSolveConfirm] = useState<string | null>(null);
   const searchInputRef = useRef<HTMLInputElement>(null);
 
@@ -522,7 +523,7 @@ export function ModulesTab({
                 className={`flex flex-col justify-between gap-3 rounded-xl border p-3 transition ${cardSurface}`}
               >
                 <div className="space-y-2">
-                  {/* Top row: Name + Manual link */}
+                  {/* Top row: Name + Manual link (+ collapsed alternate versions toggle) */}
                   <div className="flex items-start justify-between gap-2">
                     <h3
                       className={`text-sm font-semibold leading-snug ${
@@ -533,17 +534,78 @@ export function ModulesTab({
                     >
                       {mod.name}
                     </h3>
-                    <a
-                      href={mod.manualUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex shrink-0 items-center gap-1 rounded-md px-1.5 py-0.5 text-[11px] font-medium text-sky-300 transition hover:bg-sky-500/15"
-                      title={`Открыть мануал ${mod.name} на ktane.timwi.de`}
-                    >
-                      Мануал
-                      <ExternalLink className="h-3 w-3" />
-                    </a>
+                    <div className="flex shrink-0 items-center gap-0.5">
+                      <a
+                        href={mod.manualUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 rounded-md px-1.5 py-0.5 text-[11px] font-medium text-sky-300 transition hover:bg-sky-500/15"
+                        title={`Открыть основной мануал ${mod.name} на ktane.timwi.de`}
+                      >
+                        Мануал
+                        <ExternalLink className="h-3 w-3" />
+                      </a>
+                      {(mod.condensedManualUrl || mod.interactiveManualUrl || mod.ruManualUrl) && (
+                        <button
+                          type="button"
+                          onClick={() =>
+                            setExpandedManuals((prev) => ({ ...prev, [mod.id]: !prev[mod.id] }))
+                          }
+                          className={`rounded-md p-0.5 transition ${
+                            expandedManuals[mod.id]
+                              ? 'bg-slate-800 text-sky-300'
+                              : 'text-slate-500 hover:bg-slate-800 hover:text-slate-200'
+                          }`}
+                          title="Другие версии мануала (сжатый, интерактивный, русский)"
+                          aria-label={`Другие версии мануала ${mod.name}`}
+                          aria-expanded={Boolean(expandedManuals[mod.id])}
+                        >
+                          <ChevronDown
+                            className={`h-3.5 w-3.5 transition ${expandedManuals[mod.id] ? 'rotate-180' : ''}`}
+                          />
+                        </button>
+                      )}
+                    </div>
                   </div>
+
+                  {/* Collapsed alternate manual versions */}
+                  {expandedManuals[mod.id] && (
+                    <div className="flex flex-wrap gap-1.5 rounded-lg border border-slate-800 bg-slate-950/70 px-2 py-1.5 text-[11px]">
+                      {mod.condensedManualUrl && (
+                        <a
+                          href={mod.condensedManualUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded bg-slate-900 px-2 py-0.5 text-amber-300 hover:bg-slate-800"
+                        >
+                          Сжатый
+                          <ExternalLink className="h-2.5 w-2.5" />
+                        </a>
+                      )}
+                      {mod.interactiveManualUrl && (
+                        <a
+                          href={mod.interactiveManualUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded bg-slate-900 px-2 py-0.5 text-emerald-300 hover:bg-slate-800"
+                        >
+                          Интерактивный
+                          <ExternalLink className="h-2.5 w-2.5" />
+                        </a>
+                      )}
+                      {mod.ruManualUrl && (
+                        <a
+                          href={mod.ruManualUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded bg-slate-900 px-2 py-0.5 text-sky-300 hover:bg-slate-800"
+                        >
+                          Русский
+                          <ExternalLink className="h-2.5 w-2.5" />
+                        </a>
+                      )}
+                    </div>
+                  )}
 
                   {/* Full-mode metadata badges (hidden in Simple mode for calm scanability) */}
                   {!isSimple && (
